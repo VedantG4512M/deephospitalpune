@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deep Hospital – Multispeciality Hospital in Charholi, Pune</title>
+<meta name="description" content="Best Multispeciality Hospital in Charholi Pune. 24 hour hospital with emergency care, experienced doctors and supportive staff.">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--primary:#0A84FF;
+--light:#F4F9FF;
+--dark:#1E1E1E;
+--accent:#E53935;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{color:var(--dark);line-height:1.6;background:white;}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 8%;
+background:white;
+box-shadow:0 4px 20px rgba(0,0,0,0.05);
+position:sticky;top:0;z-index:1000;
+}
+
+.logo{font-weight:700;font-size:20px;color:var(--primary);}
+nav a{text-decoration:none;margin-left:20px;color:#333;font-weight:500;}
+
+.hero{
+background:linear-gradient(rgba(10,132,255,0.85),rgba(10,132,255,0.85)),
+url('https://via.placeholder.com/1600x900');
+background-size:cover;
+color:white;
+text-align:center;
+padding:120px 8%;
+}
+
+.hero h1{font-size:38px;margin-bottom:15px;}
+.hero p{font-size:18px;margin-bottom:25px;}
+
+.btn{
+display:inline-block;
+padding:14px 28px;
+border-radius:8px;
+font-weight:600;
+text-decoration:none;
+margin:5px;
+}
+
+.btn-primary{background:white;color:var(--primary);}
+.btn-emergency{background:var(--accent);color:white;}
+
+.section{padding:80px 8%;}
+.section-title{text-align:center;font-size:30px;margin-bottom:50px;color:var(--primary);}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 10px 30px rgba(0,0,0,0.05);
+transition:0.3s;
+}
+
+.card:hover{transform:translateY(-5px);}
+
+.light{background:var(--light);}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:40px 8%;
+}
+
+input,textarea{
+width:100%;
+padding:14px;
+margin:10px 0;
+border-radius:6px;
+border:1px solid #ddd;
+}
+
+button{
+width:100%;
+padding:14px;
+background:var(--primary);
+color:white;
+border:none;
+border-radius:6px;
+font-weight:600;
+cursor:pointer;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:16px;
+border-radius:50%;
+font-size:22px;
+text-decoration:none;
+}
+
+.badge{
+display:inline-block;
+background:white;
+color:var(--primary);
+padding:8px 15px;
+border-radius:30px;
+font-weight:600;
+margin-top:10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">Deep Hospital</div>
+<nav>
+<a href="#services">Services</a>
+<a href="#doctors">Doctors</a>
+<a href="#reviews">Reviews</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>24/7 Trusted Multispeciality Care in Charholi, Pune</h1>
+<p>Best Hospital in Charholi Pune with experienced doctors and supportive staff.</p>
+
+<a href="tel:07744096868" class="btn btn-emergency">Emergency Call</a>
+<a href="#contact" class="btn btn-primary">Book Appointment</a>
+
+<div class="badge">⭐ 4.8 Google Rating | 65+ Reviews | Open 24 Hours</div>
+</section>
+
+<section class="section light" id="services">
+<h2 class="section-title">Our Services</h2>
+<div class="grid">
+<div class="card"><h3>OPD Services</h3><p>Expert consultations and diagnosis.</p></div>
+<div class="card"><h3>IPD Services</h3><p>Complete inpatient monitoring and care.</p></div>
+<div class="card"><h3>Emergency Care</h3><p>24 hour hospital in Charholi for urgent treatment.</p></div>
+<div class="card"><h3>Laboratory Services</h3><p>Fast and accurate diagnostic testing.</p></div>
+<div class="card"><h3>Multispeciality Treatments</h3><p>Comprehensive treatment under one roof.</p></div>
+</div>
+</section>
+
+<section class="section" id="doctors">
+<h2 class="section-title">Our Doctors</h2>
+<div class="grid">
+<div class="card">
+<img src="https://via.placeholder.com/300x300" width="100%">
+<h3>Dr. Sachin Kulkarni</h3>
+<p>Trusted, humble and experienced doctor known for patient care.</p>
+</div>
+<div class="card">
+<img src="https://via.placeholder.com/300x300" width="100%">
+<h3>Dr. Tushar</h3>
+<p>Professional and supportive medical expert.</p>
+</div>
+</div>
+</section>
+
+<section class="section light" id="reviews">
+<h2 class="section-title">Patient Reviews</h2>
+<div class="grid">
+<div class="card">
+<p>"Very good medical treatment and knowledgeable staff. Thanks Dr Kulkarni sir & Dr Tushar sir."</p>
+</div>
+<div class="card">
+<p>"Nice hospital staff. Thank you Dr Sachin Kulkarni sir and Deep Hospital team."</p>
+</div>
+<div class="card">
+<p>"Doctors & supporting staff are highly professional and kind. Highly recommended."</p>
+</div>
+</div>
+</section>
+
+<section class="section" id="contact">
+<h2 class="section-title">Book Appointment</h2>
+<div class="grid">
+<div class="card">
+<form>
+<input type="text" placeholder="Full Name" required>
+<input type="tel" placeholder="Phone Number" required>
+<input type="date" required>
+<textarea placeholder="Message"></textarea>
+<button type="submit">Book Appointment</button>
+</form>
+</div>
+<div class="card">
+<h3>Contact Details</h3>
+<p>Deep Hospital<br>
+Pune Charholi Road, opposite Tanish Orchid,<br>
+Azad Nagar, Charholi BK, Pune, Maharashtra<br><br>
+Phone: 077440 96868<br>
+Open 24 Hours</p>
+</div>
+</div>
+</section>
+
+<footer>
+Deep Hospital – Multispeciality Hospital in Charholi Pune<br>
+24 Hour Hospital in Charholi
+</footer>
+
+<a href="https://wa.me/917744096868" class="whatsapp">💬</a>
+
+</body>
+</html>
